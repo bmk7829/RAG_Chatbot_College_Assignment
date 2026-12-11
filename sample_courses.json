@@ -1,0 +1,82 @@
+[
+  {
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "title": "Data Structures and Algorithms",
+    "credits": 4,
+    "semester": "Fall",
+    "instructor": "Dr. Anita Verma",
+    "prerequisites": "Introduction to Programming",
+    "description": "Covers arrays, linked lists, stacks, queues, trees, graphs, sorting, searching, and asymptotic complexity analysis."
+  },
+  {
+    "course_code": "CS204",
+    "department": "Computer Science",
+    "title": "Database Management Systems",
+    "credits": 4,
+    "semester": "Spring",
+    "instructor": "Prof. Rajesh Nair",
+    "prerequisites": "CS101",
+    "description": "Focuses on relational data modeling, SQL, normalization, transaction concurrency control, indexing, and B+ trees."
+  },
+  {
+    "course_code": "CS310",
+    "department": "Computer Science",
+    "title": "Introduction to Machine Learning",
+    "credits": 3,
+    "semester": "Fall",
+    "instructor": "Dr. Priya Kulkarni",
+    "prerequisites": "Linear Algebra and Probability",
+    "description": "Covers supervised and unsupervised learning, linear and logistic regression, decision trees, SVMs, clustering, and model evaluation."
+  },
+  {
+    "course_code": "CS412",
+    "department": "Computer Science",
+    "title": "Natural Language Processing and LLMs",
+    "credits": 3,
+    "semester": "Spring",
+    "instructor": "Dr. Vikram Rao",
+    "prerequisites": "CS310",
+    "description": "Explores tokenization, embeddings, sequence models, transformers, retrieval-augmented generation, and prompt evaluation."
+  },
+  {
+    "course_code": "EC201",
+    "department": "Electronics & Communication",
+    "title": "Digital Signal Processing",
+    "credits": 4,
+    "semester": "Fall",
+    "instructor": "Dr. Meera Iyer",
+    "prerequisites": "Signals and Systems",
+    "description": "Studies discrete-time signals, Z-transforms, FFT algorithms, and FIR/IIR digital filter design."
+  },
+  {
+    "course_code": "ME105",
+    "department": "Mechanical Engineering",
+    "title": "Engineering Thermodynamics",
+    "credits": 4,
+    "semester": "Fall",
+    "instructor": "Prof. Suresh Menon",
+    "prerequisites": "Physics I",
+    "description": "Covers laws of thermodynamics, entropy, ideal gas cycles, Rankine and Brayton cycles, and heat engines."
+  },
+  {
+    "course_code": "CE202",
+    "department": "Civil Engineering",
+    "title": "Structural Analysis",
+    "credits": 4,
+    "semester": "Spring",
+    "instructor": "Dr. Kavita Joshi",
+    "prerequisites": "Engineering Mechanics",
+    "description": "Analyzes determinate and indeterminate trusses, beams, bending moment diagrams, and influence lines."
+  },
+  {
+    "course_code": "EE210",
+    "department": "Electrical Engineering",
+    "title": "Power Systems Engineering",
+    "credits": 3,
+    "semester": "Spring",
+    "instructor": "Prof. Arvind Deshmukh",
+    "prerequisites": "Circuit Theory",
+    "description": "Examines AC power transmission, load flow analysis, fault calculation, and grid protection relays."
+  }
+]
